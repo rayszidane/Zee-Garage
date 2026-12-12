@@ -1,0 +1,6 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Fix konflik visibility collapse pada Bootstrap */
+.navbar-collapse.collapse {
+    visibility: visible !important;
+}

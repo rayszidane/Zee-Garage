@@ -1,0 +1,295 @@
+/**
+ * Zee Garage - Black & Yellow Automotive Theme
+ * Rekayasa Web
+ */
+
+:root {
+    --zg-black: #111215;
+    --zg-dark-1: #181a1f;
+    --zg-dark-2: #22252c;
+    --zg-dark-3: #2b2f38;
+    --zg-yellow: #ffc107;
+    --zg-yellow-hover: #e0a800;
+    --zg-white: #f8fafc;
+    --zg-muted: #cbd5e1;
+    --zg-border: rgba(255, 255, 255, 0.14);
+    --zg-border-yellow: rgba(255, 193, 7, 0.45);
+}
+
+body {
+    background-color: var(--zg-black);
+    color: var(--zg-white);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Make secondary/muted text clearly legible on dark backgrounds */
+.text-secondary {
+    color: #c2ccd9 !important;
+}
+
+/* Accent Colors */
+.text-yellow {
+    color: var(--zg-yellow) !important;
+}
+
+.bg-yellow {
+    background-color: var(--zg-yellow) !important;
+    color: #111111 !important;
+}
+
+.border-yellow {
+    border-color: var(--zg-yellow) !important;
+}
+
+/* Navbar */
+.navbar-garage {
+    background-color: var(--zg-dark-1);
+    border-bottom: 2px solid var(--zg-yellow);
+}
+
+.navbar-garage .nav-link {
+    color: #e2e8f0;
+    font-weight: 500;
+    padding: 0.45rem 0.9rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.navbar-garage .nav-link:hover {
+    color: var(--zg-yellow) !important;
+}
+
+.navbar-garage .nav-link.active {
+    background-color: var(--zg-yellow);
+    color: #111111 !important;
+    font-weight: 600;
+}
+
+.brand-badge {
+    background-color: var(--zg-yellow);
+    color: #111111;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 5px;
+    letter-spacing: 0.5px;
+}
+
+/* Buttons */
+.btn-garage {
+    background-color: var(--zg-yellow);
+    color: #111111;
+    font-weight: 600;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-garage:hover,
+.btn-garage:focus {
+    background-color: var(--zg-yellow-hover);
+    color: #111111;
+}
+
+.btn-outline-garage {
+    border: 1px solid var(--zg-yellow);
+    color: var(--zg-yellow);
+    background: transparent;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-garage:hover {
+    background-color: var(--zg-yellow);
+    color: #111111;
+}
+
+/* Cards */
+.card-garage {
+    background-color: var(--zg-dark-1);
+    border: 1px solid var(--zg-border);
+    border-radius: 10px;
+    color: var(--zg-white);
+}
+
+.garage-thumb {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+}
+
+/* Hero Section */
+.hero-wrapper {
+    background: linear-gradient(135deg, #1b1b1b 0%, #111215 100%);
+    border-bottom: 1px solid var(--zg-border);
+}
+
+.hero-card {
+    background-color: var(--zg-dark-1);
+    border: 1px solid var(--zg-border);
+    border-left: 4px solid var(--zg-yellow);
+    border-radius: 12px;
+}
+
+/* Section Title & Subtitle */
+.section-subtitle {
+    color: var(--zg-yellow);
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Footer */
+.footer-garage {
+    background-color: var(--zg-dark-1);
+    border-top: 1px solid var(--zg-border);
+    color: #cbd5e1;
+}
+
+/* Forms */
+.form-control-garage,
+.form-select-garage {
+    background-color: var(--zg-dark-2) !important;
+    border: 1px solid rgba(255, 255, 255, 0.18) !important;
+    color: #ffffff !important;
+}
+
+.form-control-garage::placeholder {
+    color: #94a3b8 !important;
+}
+
+.form-control-garage:focus,
+.form-select-garage:focus {
+    background-color: var(--zg-dark-2) !important;
+    border-color: var(--zg-yellow) !important;
+    color: #ffffff !important;
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.2) !important;
+}
+
+/* Admin Panel Styling */
+.admin-topbar {
+    background-color: var(--zg-yellow) !important;
+    color: #111111 !important;
+    min-height: 60px;
+    border-bottom: 2px solid #d9a406;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.admin-topbar .topbar-brand,
+.admin-topbar .topbar-user {
+    color: #111111 !important;
+}
+
+.admin-sidebar {
+    background-color: #15171c;
+    border-right: 1px solid var(--zg-border);
+    min-height: calc(100vh - 60px);
+}
+
+.admin-sidebar-profile {
+    background-color: var(--zg-dark-2);
+    border: 1px solid var(--zg-border);
+    border-left: 3px solid var(--zg-yellow);
+    border-radius: 8px;
+}
+
+.admin-sidebar .menu-heading {
+    font-size: 0.72rem;
+    letter-spacing: 1.3px;
+    color: #94a3b8;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.admin-sidebar .nav-link {
+    color: #e2e8f0 !important;
+    border-radius: 8px;
+    padding: 0.65rem 0.9rem;
+    font-size: 0.92rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    border-left: 3px solid transparent;
+    transition: all 0.18s ease;
+}
+
+.admin-sidebar .nav-link i {
+    color: var(--zg-yellow);
+    font-size: 1rem;
+    width: 18px;
+    text-align: center;
+}
+
+.admin-sidebar .nav-link:hover {
+    background-color: rgba(255, 193, 7, 0.1);
+    color: #ffffff !important;
+    border-left-color: var(--zg-yellow);
+}
+
+.admin-sidebar .nav-link.active {
+    background-color: var(--zg-yellow) !important;
+    color: #111111 !important;
+    font-weight: 700;
+    border-left-color: #111111;
+}
+
+.admin-sidebar .nav-link.active i {
+    color: #111111 !important;
+}
+
+/* High-contrast Dark Table */
+.table-garage {
+    --bs-table-bg: transparent !important;
+    --bs-table-color: #f1f5f9 !important;
+    --bs-table-border-color: rgba(255, 255, 255, 0.1) !important;
+    --bs-table-hover-bg: rgba(255, 193, 7, 0.06) !important;
+    --bs-table-hover-color: #ffffff !important;
+    color: #f1f5f9 !important;
+}
+
+.table-garage > :not(caption) > * > * {
+    background-color: transparent !important;
+    color: #f1f5f9 !important;
+    border-bottom-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.table-garage thead > tr > th {
+    background-color: #23262e !important;
+    color: var(--zg-yellow) !important;
+    font-weight: 700;
+    font-size: 0.85rem;
+    border-bottom: 2px solid rgba(255, 193, 7, 0.35) !important;
+    white-space: nowrap;
+}
+
+.table-garage td {
+    vertical-align: middle;
+    font-size: 0.9rem;
+}
+
+/* Login Card */
+.login-card {
+    background-color: var(--zg-dark-1);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-top: 4px solid var(--zg-yellow);
+    border-radius: 14px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+    max-width: 440px;
+    width: 100%;
+}
+
+.input-group-garage .input-group-text {
+    background-color: var(--zg-dark-2);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    color: var(--zg-yellow);
+}
+
+.dummy-account-box {
+    border: 1px dashed rgba(255, 193, 7, 0.55);
+    background-color: rgba(255, 193, 7, 0.08);
+    border-radius: 8px;
+}
